@@ -222,6 +222,104 @@
       .footer-inner { flex-direction: column; }
     }
     @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+    /* Hide any remaining WTC/BTC badges */
+.artifact-tag {
+  display: none;
+}
+
+.portfolio-section[id^="insight-"] .experience-card,
+.portfolio-section[id^="insight-"] .reflection > .panel {
+  display: flow-root;
+  min-height: 0;
+  padding: 0;
+  border: none;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+  color: #171717;
+  font-weight: 350;
+}
+
+
+.portfolio-section[id^="insight-"] .connection-grid,
+.portfolio-section[id^="insight-"] .reflection {
+  display: block;
+  margin: 0;
+}
+
+
+.portfolio-section[id^="insight-"] .experience-card > p,
+.portfolio-section[id^="insight-"] .reflection > .panel > p {
+  margin: 0 0 1.25em;
+  color: #171717;
+  font-weight: 350;
+  text-indent: 2em;
+  line-height: 1.75;
+}
+
+
+.portfolio-section[id^="insight-"] .placeholder strong {
+  color: #171717;
+  font-weight: 600;
+}
+
+
+.portfolio-section[id^="insight-"] .artifact.artifact-side {
+  float: right;
+  width: 38%;
+  max-width: 360px;
+  min-height: 0;
+  display: block;
+  margin: 5px 0 20px 28px;
+  padding: 14px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: #fafafa;
+}
+
+/* Optional left-side placement */
+.portfolio-section[id^="insight-"] .artifact.artifact-left {
+  float: left;
+  margin: 5px 28px 20px 0;
+}
+
+.artifact.artifact-side h3 {
+  margin: 0 0 8px;
+  font-size: .95rem;
+  line-height: 1.3;
+}
+
+.artifact.artifact-side p {
+  margin: 0;
+  color: #333;
+  font-size: .85rem;
+  font-weight: 400;
+  line-height: 1.5;
+  text-indent: 0;
+}
+
+.artifact.artifact-side iframe {
+  display: block;
+  width: 100%;
+  height: 320px;
+  margin-top: 12px;
+}
+
+.artifact-open {
+  display: inline-block;
+  margin-top: 10px;
+  color: var(--garnet);
+  font-size: .85rem;
+}
+
+@media (max-width: 850px) {
+  .portfolio-section[id^="insight-"] .artifact.artifact-side {
+    float: none;
+    width: 100%;
+    max-width: none;
+    margin: 0 0 20px;
+  }
+}
   </style>
 </head>
 <body>
@@ -248,7 +346,7 @@
         <div>
           <p class="eyebrow">Graduation with Leadership Distinction in Research</p>
           <p class="class-line">Class of 2027 · The University of South Carolina</p>
-          <h1 id="hero-title">Pillars of my Undergraduate Experience: Curiosity, Communication, and Contribution</h1>
+          <h1 id="hero-title">Pillars of my Leadership: Curiosity, Communication, and Contribution</h1>
           <p class="hero-copy">A portfolio connecting coursework, laboratory research, and teaching to my leadership development.</p>
           <div class="hero-meta" aria-label="Academic information">
             <span>Biochemistry &amp; Molecular Biology, B.S.</span>
@@ -266,14 +364,13 @@
     <div class="page-shell">
       <section class="portfolio-section" id="about">
         <div class="section-head">
-          <div class="section-number">Introduction</div>
           <div>
             <h2>About Me</h2>
           </div>
         </div>
         <div class="about-grid">
            <aside class="panel soft">
-            <h3>Me at a glance</h3>
+            <h3>At a glance</h3>
             <ul class="quick-facts">
               <li><span>Name</span>Daniel Simpson</li>
               <li><span>GLD pathway</span>Research</li>
@@ -283,7 +380,6 @@
             </ul>
           </aside>
           <article class="panel placeholder">
-            <h3>My story</h3>
             <p> I grew up in Storrs, Connecticut, raised by parents who had paved their own way to success. My father, an immigrant from Jamaica, is in his 30th year at Pratt & Whitney as an aerospace engineer designing parts for the engines that power fighter jets like the F-35 and F-22. 
               My mother, who has provided for herself since she was 19, is in her third decade teaching English as a second language. 
               My mother taught me to read at a young age, and my father instilled in me his problem-solving mindset. I've been fated for a life where learning is a core value. From a young age, I would take things apart to figure out how they work, I've always asked a lot of questions, and I'm always looking for an alternative method. </p>
@@ -305,7 +401,7 @@
           <div><p>Research has taught me that curiosity is the engine that drives discovery. I’ve always had a hunger for understanding how things work, and a particular fascination with the human body, our diets, and factors that cause disease. Research has shown me how to apply and nurture this curiosity.</p></div>
         </div>
           <div class="reflection reflection-before">
-          <article class="panel placeholder"><p><strong>Joining a research group</strong>strong> was a leap of curiosity. I had no idea what I was getting into, and every other word that my Principal Investigator (PI) spoke sounded foreign. I had no college coursework in relevant subjects, other than the little background general chemistry and calculus gave me. It took a lot of dissecting the studies that my PI and his colleagues had published to begin to understand the goals of the group. The research seemed totally abstract to me at first, but I didn’t give it up because I wanted it to make sense. The research group is focused on studying the structure and function of a human ‘switch’ protein called K-Ras that naturally cycles between active and inactive states. When K-Ras is in its active form, it activates signaling pathways that tell the cell to grow and replicate. Some DNA mutations in the K-Ras gene can cause amino acid substitutions that alter the shape of the protein and cause it to stay ‘active’ for longer. When K-Ras stays active for too long, the active form builds up in affected cells, which enhances growth signaling and can lead to the out-of-control cell growth associated with cancer. The goal of the research group is to figure out how mutations alter K-Ras structure and regulation to favor its active state, and to discover potential therapeutic strategies for cancers caused by K-Ras mutation.</p></article>
+          <article class="panel placeholder"><p><strong>Joining a research group</strong> was a leap of curiosity. I had no idea what I was getting into, and every other word that my Principal Investigator (PI) spoke sounded foreign. I had no college coursework in relevant subjects, other than the little background general chemistry and calculus gave me. It took a lot of dissecting the studies that my PI and his colleagues had published to begin to understand the goals of the group. The research seemed totally abstract to me at first, but I didn’t give it up because I wanted it to make sense. The research group is focused on studying the structure and function of a human ‘switch’ protein called K-Ras that naturally cycles between active and inactive states. When K-Ras is in its active form, it activates signaling pathways that tell the cell to grow and replicate. Some DNA mutations in the K-Ras gene can cause amino acid substitutions that alter the shape of the protein and cause it to stay ‘active’ for longer. When K-Ras stays active for too long, the active form builds up in affected cells, which enhances growth signaling and can lead to the out-of-control cell growth associated with cancer. The goal of the research group is to figure out how mutations alter K-Ras structure and regulation to favor its active state, and to discover potential therapeutic strategies for cancers caused by K-Ras mutation.</p></article>
         </div>
         <div class="connection-grid">
           <article class="experience-card placeholder"><p>My early exposure to research gave me a head start in many of my courses. I had gotten hands-on experience with basic molecular biology and protein chemistry techniques before ever learning about them in the classroom. I had witnessed how biology and chemistry principles could be applied – before I understood the principles at all. Having a limited context in the lab motivated my curiosity as I progressed through my courses. I wanted to build a better knowledge base so I could understand the projects in the research lab. Instead of memorizing disjointed concepts as I learned them, I was looking for how I could connect them to questions and procedures I had encountered in the lab. It was as if I collected some of the puzzle pieces in the lab, and I had to find the rest in my coursework.</p></article>
@@ -316,13 +412,13 @@
           <article class="panel placeholder"><p>Undergraduate research exposed me to a structured framework for identifying knowledge gaps and evaluating ways to fill them through experimentation. This application of curiosity to investigate unknowns is the cornerstone of what it means to be a scientist and will be essential for me in a career as a researcher. Research has given me an outlet for curiosity and taught me how to turn interests into questions that I can investigate. My research experience has been instrumental in motivating me to pursue doctoral education, where I hope to gain more independence in developing research questions, designing experiments to address them, and pursuing scientific discovery.</p></article>
         </div>
         <div class="artifact-row">
-          <article class="artifact"><span class="artifact-tag">WTC artifact</span><div><h3>Lecture Slides From Protein Biochemistry and Metabolism (Chemistry 555)</h3><p>These lecture slides illustrate the underlying principles behind two protein purification methods, affinity chromatography and size-exclusion chromatography.<em>Slides created by Dr. Nicholas Truex.</em></p>
-            <iframe src="WTC555.pdf" title="Lecture Slides From Protein Biochemistry and Metabolism (Chemistry 555)" width="100%"   height="600">
+          <article class="artifact artifact-side"><div><h3>Lecture Slides From Protein Biochemistry and Metabolism (Chemistry 555)</h3><p>These lecture slides illustrate the underlying principles behind two protein purification methods, affinity chromatography and size-exclusion chromatography.<em> Slides created by Dr. Nicholas Truex.</em></p>
+            <iframe src="WTC555.pdf" title="Lecture Slides From Protein Biochemistry and Metabolism (Chemistry 555)" width="100%"   height="320">
             </iframe>
           </div>
           </article>
-          <article class="artifact"><span class="artifact-tag">BTC artifact</span><div><h3>An Application for Renewal of an Undergraduate Research Grant</h3><p>In this grant application, I explain our unresolved questions, the method we chose to investigate them further, and the rationale for choosing it.<em> Developed with guidance from my principal investigator.</em></p>
-            <iframe src="F26GrantApplication.pdf" title="An Application for Renewal of an Undergraduate Research Grant" width="100%" height="600">
+          <article class="artifact artifact-side"><div><h3>An Application for Renewal of an Undergraduate Research Grant</h3><p>In this grant application, I explain our unresolved questions, the method we chose to investigate them further, and the rationale for choosing it.<em> Developed with guidance from my principal investigator.</em></p>
+            <iframe src="F26GrantApplication.pdf" title="An Application for Renewal of an Undergraduate Research Grant" width="100%" height="320">
             </iframe>
           </div>
           </article>
@@ -348,13 +444,13 @@
           <article class="panel placeholder"><p>My roles in teaching and research have influenced one another and my broader undergraduate experience. Supplemental Instruction taught me the difference between informing and teaching. To teach, I learned to adapt explanations to provide enough context for my audience to engage, ask questions, and build on their knowledge. As a student, I hadn’t fully recognized or appreciated this responsibility until I put myself on the teaching side. Teaching also exposed my own knowledge gaps and motivated me to continue learning. I’ve applied these lessons when presenting my own research and discussing published studies. Research and teaching experiences have prepared me for a career in scientific research where I will need to discuss results with colleagues and nonspecialists, write grants and publications, and mentor other researchers. I want to continue evolving in my ability to inspire others with knowledge the way it inspires me. Being able to share ideas thoughtfully is essential for promoting curiosity and research interest in others, and will help me grow as a teacher, scientist, and leader.</p></article>
         </div>
         <div class="artifact-row">
-          <article class="artifact"><span class="artifact-tag">WTC artifact</span><div><h3>A Study Guide from Organic Chemistry II (Chemistry 334)</h3><p>A study guide I created for myself when I took Chemistry 334, that I later used as a reference in Supplemental Instruction sessions.</p>
-          <iframe src="Research Paper Spring 25.pdf" title="A Study Guide from Organic Chemistry II (Chemistry 334)" width="100%" height="600">
+          <article class="artifact artifact-side"><div><h3>A Study Guide from Organic Chemistry II (Chemistry 334)</h3><p>A study guide I created for myself when I took Chemistry 334, that I later used as a reference in Supplemental Instruction sessions.</p>
+          <iframe src="Reactions and Reagents.pdf" title="A Study Guide from Organic Chemistry II (Chemistry 334)" width="100%" height="320">
             </iframe>
           </div>
           </article>
-          <article class="artifact"><span class="artifact-tag">BTC artifact</span><div><h3>My Poster Presentation from Discover USC 2026</h3><p>The presentation I created and presentated at Discover USC 2026. I included an introduction to the research for a broad audience, procedural illustrations, and findings.</p>
-          <iframe src="DiscoverUSC26.pdf" title="My Poster Presentation from Discover USC 2026" width="100%" height="600">
+          <article class="artifact artifact-side"><div><h3>My Poster Presentation from Discover USC 2026</h3><p>The presentation I created and presentated at Discover USC 2026. I included an introduction to the research for a broad audience, procedural illustrations, and findings.</p>
+          <iframe src="DiscoverUSC26.pdf" title="My Poster Presentation from Discover USC 2026" width="100%" height="320">
             </iframe>
           </div>
           </article>
@@ -379,13 +475,13 @@
           <article class="panel placeholder"><p>These experiences helped me distinguish between producing evidence, setting standards, and testing against those standards. With a passion for public health advocacy and scientific exploration, this perspective has contributed to my motivation to pursue biomedical research. I hope to develop and investigate unanswered questions, to discover potential treatments, and to evaluate their implications for human health.</p></article>
         </div>
         <div class="artifact-row">
-          <article class="artifact"><span class="artifact-tag">WTC artifact</span><div><h3>A Research Paper from Rhetoric and Composition (English 102)</h3><p>A research paper I wrote to examine cannabis regulation from a public health perspective.</p>
-          <iframe src="Research Paper Spring 25.pdf" title="A Research Paper from Rhetoric and Composition (English 102)" width="100%" height="600">
+          <article class="artifact artifact-side"><div><h3>A Research Paper from Rhetoric and Composition (English 102)</h3><p>A research paper I wrote to examine cannabis regulation from a public health perspective.</p>
+          <iframe src="Research Paper Spring 25.pdf" title="A Research Paper from Rhetoric and Composition (English 102)" width="100%" height="320">
             </iframe>
           </div>
           </article>
-          <article class="artifact"><span class="artifact-tag">BTC artifact</span><div><h3>An Offer Letter from an Internship at Phoenix Environmental Laboratories</h3><p>An offer letter documenting my responsibilities as a laboratory technician intern at Phoenix Environmental Laboratories.</p>
-          <iframe src="Simpson, Daniel_Phoenix Offer LetterLAB copy.pdf" title="An Offer Letter from an Internship at Phoenix Environmental Laboratories" width="100%" height="600">
+          <article class="artifact artifact-side"><div><h3>An Offer Letter from an Internship at Phoenix Environmental Laboratories</h3><p>An offer letter documenting my responsibilities as a laboratory technician intern at Phoenix Environmental Laboratories.</p>
+          <iframe src="Simpson, Daniel_Phoenix Offer LetterLAB copy.pdf" title="An Offer Letter from an Internship at Phoenix Environmental Laboratories" width="100%" height="320">
             </iframe>
           </div>
           </article>
