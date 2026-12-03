@@ -371,6 +371,76 @@
 #leadership h3 {
   color: #171717;
 }
+    #leadership .steps {
+  gap: 8px;
+}
+
+#leadership .step {
+  padding: 14px 16px 14px 54px;
+}
+
+#leadership .step::before {
+  left: 14px;
+  top: 14px;
+  width: 26px;
+  height: 26px;
+  font-size: .85rem;
+}
+    .portfolio-section .section-head {
+  display: block;
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.portfolio-section .section-head h2 {
+  max-width: 950px;
+  margin: 0 auto;
+  font-size: clamp(1.8rem, 3.2vw, 2.7rem);
+  line-height: 1.15;
+}
+
+.portfolio-section .section-number {
+  display: block;
+  margin-bottom: 8px;
+}
+    #about article.panel.placeholder > p,
+.portfolio-section[id^="insight-"] .experience-card > p,
+.portfolio-section[id^="insight-"] .reflection > .panel > p,
+#leadership .panel > p,
+#leadership .step > p {
+  font-size: .95rem;
+  line-height: 1.45;
+}
+
+/* Smaller text and padding in insight introduction boxes */
+.portfolio-section .insight-banner {
+  padding: 20px;
+  gap: 16px;
+}
+
+.portfolio-section .insight-banner p {
+  font-size: 1.05rem;
+  line-height: 1.4;
+}
+    @media (min-width: 851px) {
+  .portfolio-section[id^="insight-"] .artifact.artifact-side {
+    width: 43%;
+    max-width: 420px;
+    margin-left: 22px;
+  }
+}
+    .footer-thanks {
+  margin: 0;
+  padding: 24px 20px 0;
+  text-align: center;
+  color: white;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.25rem;
+}
+
+.footer-inner {
+  padding-top: 20px;
+}
   </style>
 </head>
 <body>
@@ -592,7 +662,7 @@
         <div class="leadership-grid">
           <div>
             <article class="panel placeholder">
-                 <h3>Problem statement</h3>
+                 <h3>Problem Statement</h3>
               <p>Undergraduate students at UofSC can complete a semester research contract with a faculty member to participate in independent research for chemistry credit. The course title, evaluation methods, and student expectations are faculty-defined, subject to the Dean’s approval.</p>
 <p>Opportunities for students to present work and reflect on their understanding vary between research groups. Not all students present at Discover USC, and those who do may have little or no prior presentation experience.</p>
 <p>From what I’ve observed, undergraduate researchers can also become specialized in their own group’s work. Students may also have limited opportunities to interact with other undergraduate researchers or explore scientific questions, approaches, and career paths seen in other labs.</p>
@@ -630,6 +700,7 @@ The pilot would be considered successful if most participants complete all assig
   </main>
 
   <footer>
+    <p class="footer-thanks">Thank you for visiting my portfolio!</p>
     <div class="footer-inner">
       <div><strong>Daniel Simpson — Class of 2027</strong><br>Graduation with Leadership Distinction in Research</div>
       <div><a class="footer-link" href="https://www.linkedin.com/in/danielsimpson29" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
